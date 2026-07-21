@@ -90,5 +90,5 @@ This app uses AJAX polling for fetching messages.
 
 For true real-time chat, you can extend it with Django Channels (WebSockets).
 
-🧑‍💻 Author
+🧑‍💻 Author: UGONO AKPEVWEOGHENE
 Built with ❤️ using Django.
